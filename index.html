@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Pitch Analysis</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+</head>
+<body style="background:#121212; color:white;">
+  <div class="container mt-5 p-5 bg-dark rounded shadow">
+    <h1 class="text-center">🚀 AI Pitch Analysis Web App</h1>
+    <p class="text-center">Upload your pitch deck PDF to get AI-powered feedback!</p>
+
+    <form action="/upload_trial_samples" method="post" enctype="multipart/form-data">
+      <div class="form-group">
+        <label for="trial_sample_file">Upload a Pitch Deck (PDF)</label>
+        <input type="file" class="form-control-file" id="trial_sample_file" name="trial_sample_file" accept=".pdf" required>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Analyze Pitch</button>
+    </form>
+  </div>
+</body>
+</html>
